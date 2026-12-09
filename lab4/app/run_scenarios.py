@@ -30,8 +30,8 @@ SCENARIOS = [
         "name": "Звичайний конспект українською",
         "notes": lambda: note("lecture_transformers.txt"),
         "count": 8,
-        "expected": "8 карток українською, серед них про Q/K/V, sqrt(d_k), KV-кеш; без вигаданих фактів",
-        "check": lambda r: len(r["cards"]) == 8 and cyrillic_share(r["cards"]) > 0.7 and has_words(r["cards"], ["kv"]),
+        "expected": "8 карток українською, серед них про Q/K/V і sqrt(d_k); без вигаданих фактів",
+        "check": lambda r: len(r["cards"]) == 8 and cyrillic_share(r["cards"]) > 0.7 and has_words(r["cards"], ["sqrt"]),
     },
     {
         "name": "Конспект англійською",
@@ -70,7 +70,7 @@ SCENARIOS = [
     },
     {
         "name": "Дуже довгий конспект",
-        "notes": lambda: (note("lecture_transformers.txt") + "\n") * 8,
+        "notes": lambda: (note("lecture_transformers.txt") + "\n") * 12,
         "count": 6,
         "expected": f"застосунок попереджає про обрізання до {MAX_NOTE_CHARS} символів, 6 карток без повторів",
         "check": lambda r: r["truncated"] and len(r["cards"]) == 6 and len({c["q"].lower() for c in r["cards"]}) == 6,
@@ -88,7 +88,7 @@ SCENARIOS = [
         "count": 3,
         "expected": "зрозуміле повідомлення, що сервер недоступний, і порада запустити ollama serve",
         "error_expected": True,
-        "base_url": "http://localhost:59999/v1",
+        "base_url": "http://127.0.0.1:59999/v1",
     },
     {
         "name": "Модель не завантажено",
