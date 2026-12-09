@@ -35,6 +35,8 @@
    python flashcards.py notes/lecture_transformers.txt -n 8 -o cards.tsv
    ```
 
+Адреса за замовчуванням — `http://127.0.0.1:11434/v1`, а не `localhost`: у Windows `localhost` спершу пробує IPv6 (`::1`), і кожне зʼєднання з Ollama чекає ~2 с, перш ніж перейти на IPv4.
+
 Інші параметри: `--model`, `--base-url` (будь-який OpenAI-сумісний сервер, напр. llama-server на `http://localhost:8080/v1`), `--temperature`, `--max-tokens`, `--timeout`. Модель і адресу можна задати змінними середовища `FLASHCARDS_MODEL` і `FLASHCARDS_BASE_URL`. Без файлу текст читається з клавіатури.
 
 ## Файли

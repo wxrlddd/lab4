@@ -7,7 +7,7 @@ import time
 
 from openai import APIConnectionError, APIStatusError, APITimeoutError, NotFoundError, OpenAI
 
-DEFAULT_BASE_URL = os.environ.get("FLASHCARDS_BASE_URL", "http://localhost:11434/v1")
+DEFAULT_BASE_URL = os.environ.get("FLASHCARDS_BASE_URL", "http://127.0.0.1:11434/v1")
 DEFAULT_MODEL = os.environ.get("FLASHCARDS_MODEL", "qwen3:4b-instruct-2507-q4_K_M")
 MAX_NOTE_CHARS = 9000
 
