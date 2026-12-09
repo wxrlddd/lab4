@@ -1,0 +1,51 @@
+> python flashcards.py notes\lecture_transformers.txt -n 8 -o ..\demo\cards_transformers.tsv
+
+Генерую картки… 504 токенів, 6.1 с
+1. Що таке трансформер?
+   → Трансформер — архітектура нейромережі, запропонована у статті «Attention Is All You Need» (2017).
+
+2. Як відрізняється трансформер від рекурентних шарів?
+   → Трансформер використовує механізм уваги, тому всі токени послідовності обробляються паралельно.
+
+3. Що таке self-attention?
+   → Для кожного токена обчислюються вектори запиту (Q), ключа (K) і значення (V).
+
+4. Як обчислюються ваги уваги?
+   → Ваги уваги — softmax(QK^T / sqrt(d_k)), де d_k — розмірність ключів.
+
+5. Чому ділять на sqrt(d_k) у формулі ваг?
+   → Ділення на sqrt(d_k) не дає скалярним добуткам ставати завеликими.
+
+6. Що таке multi-head attention?
+   → Запускає кілька голів уваги паралельно, кожна дивиться на свої залежності.
+
+7. Чому до ембедингів додають позиційне кодування?
+   → Оскільки увага не враховує порядок, до ембедингів додають позиційне кодування.
+
+8. Як використовується маска в decoder-only моделях?
+   → Маска забороняє токену дивитися на наступні токени під час генерації.
+
+Карток: 8, час: 6.2 с
+Збережено у ..\demo\cards_transformers.tsv
+
+------------------------------------------------------------
+
+> python flashcards.py notes\lecture_en_gradient.txt -n 5
+
+Генерую картки… 154 токенів, 1.9 с
+1. What does linear regression predict?
+   → It predicts y = w·x + b.
+
+2. How is linear regression trained?
+   → By minimizing mean squared error (MSE).
+
+3. What is the gradient descent update rule?
+   → w ← w − η·∇L, where η is the learning rate.
+
+4. What happens if the learning rate is too large?
+   → Training diverges.
+
+5. What is L2 regularization and how does it help?
+   → It adds λ·||w||² to the loss and reduces overfitting by keeping weights small.
+
+Карток: 5, час: 1.9 с

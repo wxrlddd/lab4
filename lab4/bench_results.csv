@@ -1,0 +1,9 @@
+label,model,concurrency,requests,errors,ttft_p50_s,ttft_p95_s,tokens_per_s_per_user_p50,throughput_tokens_per_s,reasoning
+before,qwen3:4b,1,16,0,0.043,0.075,98.7,96.7,False
+before,qwen3:4b,2,16,0,2.061,2.088,98.7,97.7,False
+before,qwen3:4b,4,16,0,6.138,6.205,98.7,97.8,False
+before,qwen3:4b,8,16,0,14.287,14.345,98.6,97.7,False
+after,qwen3:4b-instruct-2507-q4_K_M,1,16,0,0.046,0.076,95.3,92.5,False
+after,qwen3:4b-instruct-2507-q4_K_M,2,16,0,0.074,0.091,36.8,80.0,False
+after,qwen3:4b-instruct-2507-q4_K_M,4,16,0,0.091,0.135,65.8,216.2,False
+after,qwen3:4b-instruct-2507-q4_K_M,8,16,0,5.562,11.003,71.5,119.6,False
