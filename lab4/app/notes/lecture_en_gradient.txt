@@ -1,0 +1,7 @@
+Lecture 2. Linear models and gradient descent.
+Linear regression predicts y = w·x + b and is trained by minimizing mean squared error (MSE).
+Gradient descent updates parameters in the direction opposite to the gradient: w ← w − η·∇L, where η is the learning rate.
+If the learning rate is too large, training diverges; if it is too small, training is slow.
+Logistic regression applies the sigmoid function to the linear output and is trained with binary cross-entropy loss.
+L2 regularization adds λ·||w||² to the loss and reduces overfitting by keeping weights small.
+Stochastic gradient descent computes the gradient on a mini-batch instead of the whole dataset.
